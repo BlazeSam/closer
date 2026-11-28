@@ -1,6 +1,8 @@
 // M1 spike: token -> create order -> (you approve as sandbox buyer) -> capture -> COMPLETED.
 // Usage: npm run paypal:spike               (creates order, prints approval URL)
 //        npm run paypal:spike -- <orderId>  (captures after you approved it)
+// Made changes
+
 import "dotenv/config";
 import { captureOrder, createOrder, verifyCapture } from "../lib/paypal";
 
